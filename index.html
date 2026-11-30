@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sefa Demirtürk</title>
+  <meta name="description" content="Sefa Demirtürk - kişisel web sitesi ve blog" />
+  <meta name="theme-color" content="#f6f3ec" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231d1b16'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='%23f6f3ec' font-family='Georgia' font-weight='bold'>sd</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#icerik" class="atla">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="ust-ic">
+      <a href="#/" class="logo">sefademirturk<span>.com</span></a>
+      <button id="menuButonu" class="menu-butonu" aria-label="Menüyü aç">☰</button>
+      <nav id="menu" class="menu"></nav>
+      <button id="temaButonu" class="tema" aria-label="Temayı değiştir">☾</button>
+    </div>
+  </header>
+
+  <main id="icerik" class="icerik"></main>
+
+  <footer class="alt">
+    <div class="alt-ic">
+      <div>
+        <strong id="altIsim"></strong>
+        <p id="altSlogan" class="soluk"></p>
+      </div>
+      <div id="altLinkler" class="alt-linkler"></div>
+    </div>
+    <p class="telif soluk">© <span id="yil"></span> · sefademirturk.com</p>
+  </footer>
+
+  <!-- Sıra önemli: önce veriler, sonra yazılar, en son uygulama -->
+  <script src="veriler.js"></script>
+  <script src="yazilar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
