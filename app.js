@@ -181,8 +181,21 @@ function hakkimdaSayfasi() {
     </section>
     <section class="blok">
       <h2 class="blok-baslik">Yetenekler</h2>
-      <div class="cipler">${SITE.yetenekler.map((y) => `<span class="cip">${kacis(y)}</span>`).join("")}</div>
+      ${yetenekBlogu(SITE.yetenekler)}
     </section>`;
+}
+
+// Yetenekler düz liste ya da { "Kategori": [...] } biçiminde olabilir
+function yetenekBlogu(y) {
+  const cipler = (liste) => `<div class="cipler">${liste.map((x) => `<span class="cip">${kacis(x)}</span>`).join("")}</div>`;
+  if (Array.isArray(y)) return cipler(y);
+  return `<div class="yetenek-gruplari">${Object.entries(y)
+    .map(([kategori, liste]) => `
+      <div class="yetenek-grubu">
+        <h3>${kacis(kategori)}</h3>
+        ${cipler(liste)}
+      </div>`)
+    .join("")}</div>`;
 }
 
 function deneyimSayfasi() {

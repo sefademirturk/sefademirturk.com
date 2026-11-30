@@ -124,6 +124,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.2; }
 
 .cipler { display: flex; flex-wrap: wrap; gap: .5rem; }
 .cip { border: 1px solid var(--cizgi); background: var(--yuzey); border-radius: 999px; padding: .3rem .85rem; font-size: .85rem; }
+.yetenek-gruplari { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+.yetenek-grubu { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 14px; padding: 1.3rem; }
+.yetenek-grubu h3 { font-size: 1.05rem; margin-bottom: .8rem; }
+.yetenek-grubu .cip { background: var(--arka); }
 .cipler.kucuk .cip { font-size: .75rem; padding: .15rem .6rem; font-family: var(--mono); }
 
 .zaman-cizelgesi { list-style: none; border-left: 1px solid var(--cizgi); margin-left: .3rem; }
